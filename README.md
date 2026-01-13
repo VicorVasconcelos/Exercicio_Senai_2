@@ -1,27 +1,41 @@
-# LojaGames
+# Victor Games
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.0.4.
+Exercicio do curso de Desenvolvedor FullStack do Senai.
 
-## Development server
+Desenvolvido por Victor Vasconcelos.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Aplicacao web em Angular 15 para vitrine de games, com paginas de inicio, menu, login e rodape.
 
-## Code scaffolding
+## Requisitos
+- Node 18 LTS recomendado (Node 24 gera aviso de suporte no Angular 15).
+- npm instalado.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Como executar em desenvolvimento
+1. Instale as dependencias:
+	```bash
+	npm install
+	```
+2. Suba o servidor de desenvolvimento:
+	```bash
+	npx ng serve
+	```
+3. Acesse http://localhost:4200/ no navegador.
 
-## Build
+## Scripts disponiveis
+- `npm start`: executa `ng serve`.
+- `npm run build`: gera o build em `dist/`.
+- `npm test`: roda testes unitarios (Karma/Jasmine).
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Estrutura principal
+- `src/app/menu`: cabecalho e navegacao.
+- `src/app/login`: tela de login (mock, sem backend real).
+- `src/app/inicio`: pagina inicial e banners.
+- `src/app/rodape`: rodape do site.
+- `src/styles.css`: estilos globais e complementos de componentes.
 
-## Running unit tests
+## Observacoes
+- Se nao tiver Angular CLI global, use `npx ng ...` na raiz do projeto.
+- Ajuste endpoints de API quando integrar a um backend real.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## Licenca
+Uso educacional.
